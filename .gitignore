@@ -1,0 +1,45 @@
+# Build results
+bin/
+obj/
+
+# User-specific files
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Visual Studio Code
+.vscode/
+
+# Mac build files
+*.DS_Store
+
+# Windows build files
+Thumbs.db
+
+# MAUI specific
+**/bin/
+**/obj/
+
+# NuGet
+*.nupkg
+# Packages folder can be ignored if using PackageReference
+packages/
+# NuGet v3's project.json files produces this folder
+project.lock.json
+# NuGet v4+ produces this folder in the solution root
+.nuget/
+
+# Others
+*.log
+*.tlog
+*.vspscc
+*.vssscc
+*.pdb
+*.cache
+*.dbmdl
+*.bak
+*.backup
+*.tmp
+*.temp
+*.vs/
